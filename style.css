@@ -1,0 +1,55 @@
+table {
+    border: 1px solid gray;
+    border-collapse: collapse;
+    width: 80%;
+    margin: auto;
+
+}
+
+tr,
+th,
+td {
+    border: 1px solid gray;
+    font-size: 30px;
+}
+
+.btndel {
+    width: 50%;
+    height: 100%;
+}
+
+.btnEDitt {
+    width: 50%;
+    height: 100%;
+}
+
+.dialog {
+    border: 2px solid red;
+    padding: 20px;
+    width: 500px;
+    border-radius: 10px;
+}
+
+.addForm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.name {
+    margin-bottom: 7px;
+    height: 30px;
+    border-radius: 10px;
+}
+
+.clock {
+    margin-bottom: 7px;
+    height: 33px;
+    border-radius: 10px;
+}
+
+.closes {
+    margin-bottom: 7px;
+    height: 33px;
+    border-radius: 10px;
+}
